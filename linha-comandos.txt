@@ -1,0 +1,5 @@
+Comandos da Linha de Comandos (Ficha 1)
+
+- ls -la : Lista todos os ficheiros e diretorios, incluindo ocultos, com detalhes.
+- pwd : Mostra o caminho absoluto do diretorio atual.
+- mkdir pasta : Cria um novo diretorio com o nome indicado.
