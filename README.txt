@@ -1,4 +1,4 @@
-Guia de comandos - IC LEDIA
+Guia Pratico de Comandos - LEDIA
 Elementos do grupo:
 - A32141 - Miguel Araújo Costa
 - A38377 - Afonso Fernandes Marques
