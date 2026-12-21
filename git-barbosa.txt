@@ -1,0 +1,5 @@
+Comandos de Git - Secção do Afonso Barbosa
+git switch <ramo> : Muda para o ramo indicado (com -c cria um novo ramo ao mesmo tempo).
+git merge <ramo> : Junta as alterações de outro ramo ao ramo atual.
+git log --oneline : Mostra o histórico de commits de forma resumida, um por linha.
+- git status : Verifica o estado dos ficheiros no repositório.

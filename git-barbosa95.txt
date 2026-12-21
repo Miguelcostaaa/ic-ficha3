@@ -1,0 +1,4 @@
+
+git switch ramo
+git merge ramo
+git log --oneline

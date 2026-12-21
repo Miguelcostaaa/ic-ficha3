@@ -1,0 +1,4 @@
+Comandos de Git - Secção de Afonso Marques
+git status: Mostra o estado atual dos ficheiros
+git add <ficheiro>:Adiciona alterações do diretório de trabalho à área de preparação
+git commit -m "mensagem":Regista no histórico um novo commit com as alterações preparadas
