@@ -1,0 +1,4 @@
+Comandos de Git-Secção do Dinis
+git clone <url> :Copia uma repositório remoto para o computador local.
+git branch :Lista, cria ou apaga ramos no repositório.
+git pull :Descarrega e integra as alterações mais recentes do repositório remoto.
